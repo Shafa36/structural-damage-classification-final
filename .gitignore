@@ -1,0 +1,17 @@
+# Dataset besar: jangan push ke GitHub
+data/*.csv
+!data/.gitkeep
+
+# Model dan submission hasil generate
+models/*.joblib
+models/*.pkl
+submissions/*.csv
+
+# Python / environment
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
